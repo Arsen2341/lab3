@@ -1,0 +1,9 @@
+Battle_Droid1,0,20
+Medical_Droid1,0,10
+Battle_Droid2,0,10
+Medical_Droid2,70,10
+Defence_Droid1,10,10
+Defence_Droid2,0,0
+Spy_Droid1,0,0
+Spy_Droid2,50,30
+
